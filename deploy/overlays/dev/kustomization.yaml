@@ -10,4 +10,4 @@ resources:
 images:
 - name: api
   newName: ghcr.io/shanskyn/plateforme-devops-1-esgi-m1
-  newTag: 15a1b1f6
+  newTag: 38a0ab29
