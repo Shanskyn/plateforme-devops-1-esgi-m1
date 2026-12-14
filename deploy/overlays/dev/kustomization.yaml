@@ -4,9 +4,9 @@ kind: Kustomization
 namespace: dev
 
 resources:
-  - ../../base
+- ../../base
 
 images:
-  - name: api
-    newName: api
-    newTag: initial
+- name: api
+  newName: ghcr.io/shanskyn/plateforme-devops-1-esgi-m1
+  newTag: 15a1b1f6
