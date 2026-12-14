@@ -19,3 +19,4 @@ spec:
       selfHeal: true                        # annule les modifications manuelles
     syncOptions:
       - CreateNamespace=true
+      - SkipDryRunOnMissingResource=true
